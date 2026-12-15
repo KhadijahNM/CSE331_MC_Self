@@ -1,0 +1,19 @@
+# Keil generated files
+*.o
+*.d
+*.axf
+*.map
+*.lnp
+*.dep
+*.build_log
+*.lst
+*.crf
+*.uvoptx
+*.uvguix.*
+
+# Temporary files
+*.bak
+*.tmp
+
+# Keep the generated firmware
+!*.hex
